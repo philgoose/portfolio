@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 활용 · 바이브코딩 교육 강사 모집 | 좋은기분</title>
+<meta name="description" content="좋은기분(Feelsogood^^) 2027 협력 강사 모집. AI 활용 교육, 바이브코딩 실습 코치, 자격증 과정 강사. 지원서 작성 약 10분.">
+<meta name="theme-color" content="#0A1026">
+<meta property="og:site_name" content="좋은기분 Feelsogood^^">
+<meta property="og:title" content="AI 활용 · 바이브코딩 교육 강사 모집">
+<meta property="og:description" content="AI를 직접 업무에 써 본 경험, 그 경험을 쉽게 전달하는 힘. 두 가지를 갖춘 분을 찾습니다.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800;900&display=swap">
+<style>
+:root{
+  --navy:#14264A;
+  --navy-deep:#0A1026;
+  --navy-ink:#060A18;
+  --gold:#F3B94D;
+  --gold-soft:#FFD88A;
+  --paper:#F7F8FB;
+  --line:rgba(243,185,77,.22);
+  --muted:rgba(255,255,255,.62);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--navy-ink);
+  color:#fff;
+  line-height:1.7;
+  word-break:keep-all;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.wrap{width:100%;max-width:960px;margin:0 auto;padding:0 24px}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(6,10,24,.82);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.07);
+}
+.hdr{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:baseline;gap:9px;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo .mark{color:var(--gold)}
+.logo .en{font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.hdr-tag{font-size:12px;color:var(--muted);letter-spacing:-.01em}
+@media(max-width:640px){.hdr-tag{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:88px 0 96px;isolation:isolate}
+.sky{position:absolute;inset:0;z-index:-3;
+  background:
+    radial-gradient(900px 520px at 78% -8%, rgba(243,185,77,.13), transparent 62%),
+    radial-gradient(760px 480px at 12% 8%, rgba(74,126,214,.20), transparent 64%),
+    linear-gradient(175deg,#0A1026 0%,#14264A 56%,#0B1430 100%);
+}
+.stars,.stars2{position:absolute;inset:0;z-index:-2;opacity:.75}
+.stars{
+  background-image:
+    radial-gradient(1.4px 1.4px at 12% 22%, #fff, transparent),
+    radial-gradient(1.2px 1.2px at 32% 9%, #fff, transparent),
+    radial-gradient(1.6px 1.6px at 56% 28%, #fff, transparent),
+    radial-gradient(1.1px 1.1px at 72% 14%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 88% 34%, #fff, transparent),
+    radial-gradient(1.2px 1.2px at 44% 44%, #fff, transparent),
+    radial-gradient(1.3px 1.3px at 20% 58%, #fff, transparent);
+  animation:tw 5.5s ease-in-out infinite alternate;
+}
+.stars2{
+  background-image:
+    radial-gradient(1.1px 1.1px at 64% 52%, var(--gold-soft), transparent),
+    radial-gradient(1.3px 1.3px at 8% 40%, #fff, transparent),
+    radial-gradient(1px 1px at 92% 62%, #fff, transparent),
+    radial-gradient(1.4px 1.4px at 38% 70%, var(--gold-soft), transparent);
+  animation:tw 7.5s ease-in-out .9s infinite alternate;
+}
+@keyframes tw{from{opacity:.35}to{opacity:.9}}
+
+/* 수평선 = 바다 */
+.sea{position:absolute;left:0;right:0;bottom:0;height:150px;z-index:-1;
+  background:linear-gradient(180deg,transparent,rgba(10,22,52,.85) 42%,var(--navy-ink));
+}
+.sea::before{content:"";position:absolute;left:0;right:0;bottom:62px;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(243,185,77,.42),transparent)}
+
+/* 벚꽃 */
+.petal{position:absolute;top:-24px;width:11px;height:11px;z-index:-1;
+  background:linear-gradient(135deg,#FFD9E4,#FBB8CD);
+  border-radius:12px 1px 12px 1px;opacity:0;animation:fall linear infinite}
+@keyframes fall{
+  0%{transform:translate3d(0,-30px,0) rotate(0);opacity:0}
+  12%{opacity:.75}
+  100%{transform:translate3d(60px,760px,0) rotate(420deg);opacity:0}
+}
+
+.tag{display:inline-flex;align-items:center;gap:9px;
+  border:1px solid var(--line);border-radius:999px;
+  padding:7px 15px;font-size:12.5px;font-weight:600;color:var(--gold-soft);
+  background:rgba(243,185,77,.07);letter-spacing:-.01em}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--gold);
+  box-shadow:0 0 0 0 rgba(243,185,77,.6);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(243,185,77,0)}100%{box-shadow:0 0 0 0 rgba(243,185,77,0)}}
+
+h1{margin:26px 0 0;font-size:clamp(32px,6.4vw,54px);line-height:1.22;
+  font-weight:800;letter-spacing:-.035em}
+h1 em{font-style:normal;color:var(--gold);}
+.lead{margin-top:22px;font-size:clamp(16px,2.3vw,19px);font-weight:600;
+  color:rgba(255,255,255,.9);max-width:640px;letter-spacing:-.02em}
+.lead span{color:var(--gold-soft)}
+.sub{margin-top:14px;font-size:15px;color:var(--muted);max-width:620px}
+
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:34px;
+  background:var(--gold);color:#201402;font-weight:800;font-size:16px;
+  padding:16px 30px;border-radius:12px;text-decoration:none;
+  letter-spacing:-.02em;transition:.22s;
+  box-shadow:0 10px 30px -10px rgba(243,185,77,.55)}
+.cta:hover{transform:translateY(-2px);background:var(--gold-soft);
+  box-shadow:0 16px 38px -12px rgba(243,185,77,.7)}
+.cta-note{margin-top:13px;font-size:13px;color:var(--muted)}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.09);
+  border-radius:16px;overflow:hidden;margin-top:56px}
+.stat{background:#0B1227;padding:22px 18px;text-align:center}
+.stat b{display:block;font-size:clamp(20px,3.6vw,28px);font-weight:800;
+  color:var(--gold);letter-spacing:-.03em}
+.stat span{display:block;margin-top:5px;font-size:12.5px;color:var(--muted)}
+@media(max-width:560px){.stats{grid-template-columns:1fr}}
+
+/* ---------- sections ---------- */
+section{padding:74px 0}
+.sec-light{background:var(--paper);color:#101828}
+.sec-navy{background:var(--navy);}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--gold)}
+.sec-light .kicker{color:#A8761A}
+h2{margin-top:12px;font-size:clamp(24px,4.2vw,34px);font-weight:800;
+  letter-spacing:-.035em;line-height:1.3}
+.sec-desc{margin-top:14px;font-size:15.5px;color:rgba(16,24,40,.68);max-width:620px}
+.sec-navy .sec-desc{color:var(--muted)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+@media(max-width:820px){.cards{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #E6E9F0;border-radius:16px;padding:26px 22px;
+  transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold);
+  box-shadow:0 14px 34px -18px rgba(20,38,74,.4)}
+.card .no{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.1em}
+.card h3{margin-top:10px;font-size:18.5px;font-weight:800;letter-spacing:-.03em;color:#101828}
+.card p{margin-top:9px;font-size:14.5px;color:#475467;line-height:1.72}
+.chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:11.5px;font-weight:600;color:#344054;background:#F2F4F7;
+  border-radius:6px;padding:4px 9px}
+
+ul.ticks{margin-top:30px;display:grid;gap:13px;list-style:none}
+ul.ticks li{display:flex;gap:13px;align-items:flex-start;font-size:15.5px;
+  letter-spacing:-.015em}
+ul.ticks li::before{content:"";flex:none;width:21px;height:21px;margin-top:3px;
+  border-radius:50%;background:rgba(243,185,77,.16);
+  border:1px solid rgba(243,185,77,.5);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F3B94D' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+  background-size:13px;background-repeat:no-repeat;background-position:center}
+.sec-light ul.ticks li::before{background-color:rgba(243,185,77,.18)}
+ul.ticks strong{font-weight:800}
+ul.ticks .note{display:block;font-size:13.5px;color:var(--muted);font-weight:400;margin-top:2px}
+.sec-light ul.ticks .note{color:#667085}
+
+/* 실적 */
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+@media(max-width:700px){.proof{grid-template-columns:1fr}}
+.pf{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:19px 20px;
+  background:rgba(255,255,255,.035)}
+.pf b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.025em}
+.pf span{display:block;margin-top:5px;font-size:13.5px;color:var(--muted)}
+
+/* 지원 절차 */
+.steps{counter-reset:s;display:grid;gap:14px;margin-top:32px;list-style:none}
+.steps li{counter-increment:s;display:flex;gap:16px;align-items:flex-start;
+  background:#fff;border:1px solid #E6E9F0;border-radius:14px;padding:20px 22px}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:9px;
+  background:var(--navy);color:var(--gold);font-weight:800;font-size:14px;
+  display:grid;place-items:center}
+.steps b{display:block;font-size:16px;font-weight:800;letter-spacing:-.03em;color:#101828}
+.steps span{display:block;margin-top:3px;font-size:14px;color:#475467}
+
+/* 마감 CTA */
+.final{text-align:center;padding:84px 0;
+  background:
+    radial-gradient(620px 300px at 50% 0%, rgba(243,185,77,.14), transparent 68%),
+    linear-gradient(180deg,#0B1430,#060A18)}
+.final h2{max-width:680px;margin-left:auto;margin-right:auto}
+.final p{margin-top:16px;color:var(--muted);font-size:15.5px}
+.mail{display:inline-block;margin-top:22px;font-size:14.5px;color:var(--gold-soft);
+  text-decoration:none;border-bottom:1px dashed rgba(243,185,77,.45);padding-bottom:2px}
+
+footer{border-top:1px solid rgba(255,255,255,.08);padding:30px 0 44px;
+  font-size:12.5px;color:rgba(255,255,255,.45);line-height:1.85}
+footer b{color:rgba(255,255,255,.72);font-weight:700}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hdr">
+    <div class="logo">좋은기분<span class="mark">^^</span><span class="en">Feelsogood</span></div>
+    <div class="hdr-tag">경영컨설팅 · AI 활용 교육 · 2023</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="sky"></div><div class="stars"></div><div class="stars2"></div>
+  <div class="sea"></div>
+  <div class="wrap">
+    <span class="tag"><i class="dot"></i>2027 협력 강사 모집 · 강사 · 실습 코치 · 보조강사</span>
+    <h1>AI를 <em>직접 써 본 사람</em>을<br>강단에 세웁니다</h1>
+    <p class="lead">필요한 건 두 가지입니다. <span>AI를 실제 업무에 적용해 본 경험</span>, 그리고 <span>그 경험을 쉬운 말로 전달하는 힘</span>.</p>
+    <p class="sub">강의 경력은 없어도 됩니다. 교안과 실습 자료는 저희가 드립니다. 처음부터 혼자 만들지 않습니다.</p>
+    <a class="cta" id="applyTop" href="#apply">지원서 제출하기 →</a>
+    <p class="cta-note">작성에 약 10분 걸립니다 · 상시 접수</p>
+
+    <div class="stats">
+      <div class="stat"><b>100%</b><span>AWS 자격증 과정 수강생 합격률</span></div>
+      <div class="stat"><b>2023~</b><span>대학 · 공공기관 · 대기업 교육 수행</span></div>
+      <div class="stat"><b>건별 위촉</b><span>본업 병행 가능 · 전속 아님</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="sec-light">
+  <div class="wrap">
+    <span class="kicker">Positions</span>
+    <h2>이런 과정을 함께 맡습니다</h2>
+    <p class="sec-desc">한 분야만 가능해도 됩니다. 과정별로 위촉하고, 맞는 건만 연결해 드립니다.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="no">01</div>
+        <h3>AI 활용 교육 강사</h3>
+        <p>직장인·소상공인·공공기관 대상 생성형 AI 실무 교육. 문서·보고서 작성, 마케팅 콘텐츠, 업무 자동화까지 연결합니다.</p>
+        <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">업무 자동화</span></div>
+      </div>
+      <div class="card">
+        <div class="no">02</div>
+        <h3>바이브코딩 · 앱 개발 실습 코치</h3>
+        <p>비전공자가 직접 웹·앱을 만들어 보는 과정. 수강생 옆에서 막힌 지점을 풀어 주고 결과물까지 끌고 갑니다.</p>
+        <div class="chips"><span class="chip">바이브코딩</span><span class="chip">노코드</span><span class="chip">웹·앱 제작</span></div>
+      </div>
+      <div class="card">
+        <div class="no">03</div>
+        <h3>자격증 과정 강사</h3>
+        <p>합격이 목표인 과정. 출제 기준에 맞춰 진도를 관리하고, 수강생 합격률로 평가받습니다.</p>
+        <div class="chips"><span class="chip">AWS CLF-C02</span><span class="chip">AWS AIF-C01</span><span class="chip">컴퓨터활용능력</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-navy">
+  <div class="wrap">
+    <span class="kicker">Who we look for</span>
+    <h2>이런 분을 찾습니다</h2>
+    <ul class="ticks">
+      <li><div><strong>AI를 본인 업무에 실제로 적용해 본 분</strong><span class="note">무엇을 얼마나 줄였는지 한 문장으로 말할 수 있으면 충분합니다.</span></div></li>
+      <li><div><strong>비전공자 앞에서 쉬운 말로 설명할 수 있는 분</strong><span class="note">용어를 많이 아는 것보다, 모르는 사람을 움직이는 쪽이 중요합니다.</span></div></li>
+      <li><div><strong>수강생 결과물까지 책임지는 분</strong><span class="note">진도를 끝내는 것이 아니라, 각자 쓸 수 있는 것을 하나 남기고 끝냅니다.</span></div></li>
+      <li><div><strong>평일 낮 또는 주말 출강이 가능한 분</strong><span class="note">대면·화상 모두 운영합니다. 지역은 전국, 거점은 청주·오송입니다.</span></div></li>
+      <li><div><strong>강의 경력은 보지 않습니다</strong><span class="note">실무 경험과 전달력을 먼저 봅니다. 첫 강의는 보조강사로 함께 들어갑니다.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec-light">
+  <div class="wrap">
+    <span class="kicker">How we work</span>
+    <h2>함께 일하는 방식</h2>
+    <ul class="ticks">
+      <li><div><strong>건별 위촉 계약</strong><span class="note">전속이 아닙니다. 본업·다른 활동과 병행하셔도 됩니다.</span></div></li>
+      <li><div><strong>강사료는 과정·시간 기준으로 사전 협의</strong><span class="note">투입 전에 금액과 범위를 문서로 확정합니다.</span></div></li>
+      <li><div><strong>교안 · 실습 자료 제공</strong><span class="note">과정별 슬라이드와 실습 과제를 드립니다. 맨땅에서 시작하지 않습니다.</span></div></li>
+      <li><div><strong>첫 투입은 동행</strong><span class="note">주강사와 함께 들어가 운영 방식을 익힌 뒤 단독 과정을 맡습니다.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec-navy">
+  <div class="wrap">
+    <span class="kicker">About</span>
+    <h2>좋은기분은</h2>
+    <p class="sec-desc">2023년 설립한 경영컨설팅·AI 교육 기업입니다. 대학, 공공기관, 상공회의소, 대기업에서 교육을 수행해 왔습니다.</p>
+    <div class="proof">
+      <div class="pf"><b>AWS 자격증 과정 전원 합격</b><span>대한상공회의소 160시간 과정 주강사 — 수강생 11명 전원 합격(100%)</span></div>
+      <div class="pf"><b>한화투자증권 AI VIBE 코딩 캠프</b><span>주강사 겸 평가위원 — 사내 팀 단위 프로젝트 운영</span></div>
+      <div class="pf"><b>대학 · 공공기관 교육</b><span>나사렛대, 강릉영동대, 경기과학기술대, 고용노동부, 한국환경공단 외</span></div>
+      <div class="pf"><b>교재 집필 · 자가출판</b><span>AWS 자격증 수험서 등 교보문고 POD 등록 저서 보유</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-light" id="apply">
+  <div class="wrap">
+    <span class="kicker">Apply</span>
+    <h2>지원 절차</h2>
+    <ol class="steps">
+      <li><div><b>지원서 작성</b><span>경력과 AI 활용 사례를 적어 주시면 됩니다. 약 10분.</span></div></li>
+      <li><div><b>서류 검토 후 개별 연락</b><span>검토 결과는 통과하신 분께만 안내드립니다.</span></div></li>
+      <li><div><b>짧은 시연 · 면담</b><span>10분 분량으로 한 주제를 설명해 주시면 됩니다. 온라인 가능.</span></div></li>
+      <li><div><b>위촉 · 첫 과정 동행</b><span>과정이 확정되면 조건을 문서로 확정하고 투입합니다.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<div class="final">
+  <div class="wrap">
+    <h2>가르칠 사람이 아니라,<br>해 본 사람을 찾습니다</h2>
+    <p>지금 접수 중입니다. 과정이 열릴 때 가장 먼저 연락드립니다.</p>
+    <a class="cta" id="applyBottom" href="#apply">지원서 제출하기 →</a>
+    <div><a class="mail" href="mailto:feelsogood.ceo@gmail.com?subject=%5B%EA%B0%95%EC%82%AC%20%EC%A7%80%EC%9B%90%5D%20%EC%A2%8B%EC%9D%80%EA%B8%B0%EB%B6%84%20%ED%98%91%EB%A0%A5%20%EA%B0%95%EC%82%AC%20%EC%A7%80%EC%9B%90">문의 · feelsogood.ceo@gmail.com</a></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <b>좋은기분 (Feelsogood^^)</b><br>
+    대표 임채훈 · 사업자등록번호 258-51-00692<br>
+    충북 청주시 흥덕구 오송읍 연제길 3-18, 302호 · feelsogood.ceo@gmail.com<br>
+    © 2026 좋은기분. All rights reserved.
+  </div>
+</footer>
+
+<script>
+/* ===== 지원서 폼 주소를 여기에 넣으면 두 버튼이 모두 연결됩니다 ===== */
+var APPLY_FORM_URL = "";
+
+(function(){
+  if (APPLY_FORM_URL) {
+    ["applyTop","applyBottom"].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) { el.href = APPLY_FORM_URL; el.target = "_blank"; el.rel = "noopener"; }
+    });
+  }
+  /* 벚꽃 */
+  var hero = document.querySelector(".hero");
+  if (!hero || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for (var i = 0; i < 12; i++) {
+    var p = document.createElement("i");
+    p.className = "petal";
+    p.style.left = (Math.random() * 96) + "%";
+    p.style.animationDuration = (9 + Math.random() * 8) + "s";
+    p.style.animationDelay = (-Math.random() * 14) + "s";
+    p.style.transform = "scale(" + (0.6 + Math.random() * 0.7) + ")";
+    hero.appendChild(p);
+  }
+})();
+</script>
+</body>
+</html>
